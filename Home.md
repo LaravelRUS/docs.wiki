@@ -1,4 +1,4 @@
-## Переводы
+- Переводы:
     - [Laravel 5.5 LTS](https://github.com/LaravelRUS/docs/tree/5.5)
     - [Laravel 5.4](https://github.com/LaravelRUS/docs/tree/5.4)
     - [Laravel 5.3](https://github.com/LaravelRUS/docs/tree/5.3)
